@@ -1,9 +1,10 @@
 {
   "name": "ELTA Courier",
   "code": "elta_courier",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "Fossasoft",
   "link": "https://github.com/fossasoft/f-commerce-elta-courier",
   "description": "Vouchers of ELTA Courier from the order page: create, print the label and tell the customer.",
-  "update": "github:fossasoft/f-commerce-elta-courier"
+  "update": "github:fossasoft/f-commerce-elta-courier",
+  "fcommerce": {"min": "2.8.0", "tested": "3.11.0"}
 }
